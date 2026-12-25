@@ -4,12 +4,8 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 //Made by StudLab from the LDraw library, the LDCad shadow library and StudLab's.
-0 //StudLab tier=primitive described=0 estimated=10 studs=studlab antistuds=studlab
+0 //StudLab tier=primitive described=0 estimated=9 studs=none antistuds=studlab
 0 !LDCAD SNAP_CLEAR
-
-0 //StudLab studs from=estimated
-0 //StudLab seat [-58.0,12.0,237.1,0.0,-1.0,0.0,12.0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=one] [secs=R 6 12] [center=false] [pos=-58 12 237.1] [ori=1 0 0 0 1 0 0 0 1]
 
 0 //StudLab antistuds from=estimated
 0 //StudLab seat [20.0,11.0,-20.0,0.0,1.0,0.0,4.0]

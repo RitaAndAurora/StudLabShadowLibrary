@@ -204,7 +204,7 @@
 0 !LDCAD SNAP_CYL [id=studo] [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=150 -4 -30] [ori=1 0 0 0 -1 0 0 0 -1]
 
 0 //StudLab connections from=estimated
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=true] [slide=true] [pos=-140 10 -30] [ori=0 0 1 1 0 0 0 1 0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=true] [slide=true] [pos=-140 10 30] [ori=0 0 1 1 0 0 0 1 0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=true] [slide=true] [pos=140 10 -30] [ori=0 0 1 1 0 0 0 1 0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=true] [slide=true] [pos=140 10 30] [ori=0 0 1 1 0 0 0 1 0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=false] [slide=true] [pos=-140 10 -40] [ori=0 0 1 -1 0 0 0 -1 0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=false] [slide=true] [pos=-140 10 40] [ori=0 0 1 1 0 0 0 1 0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=false] [slide=true] [pos=140 10 -40] [ori=0 0 1 -1 0 0 0 -1 0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=false] [slide=true] [pos=140 10 40] [ori=0 0 1 1 0 0 0 1 0]

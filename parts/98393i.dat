@@ -8,4 +8,4 @@
 0 !LDCAD SNAP_CLEAR
 
 0 //StudLab connections from=estimated
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=none] [secs=R 4 16] [center=true] [slide=true] [pos=0 -8 0] [ori=1 0 0 0 1 0 0 0 1]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=none] [secs=R 4 16] [center=false] [slide=true] [pos=0 0 0] [ori=1 0 0 0 1 0 0 0 1]

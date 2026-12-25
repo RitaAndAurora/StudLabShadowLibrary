@@ -4,7 +4,7 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 //Made by StudLab from the LDraw library, the LDCad shadow library and StudLab's.
-0 //StudLab tier=subpart described=0 estimated=28 studs=shadow antistuds=none
+0 //StudLab tier=subpart described=0 estimated=20 studs=shadow antistuds=none
 0 !LDCAD SNAP_CLEAR
 
 0 //StudLab studs from=primitives
@@ -57,9 +57,7 @@
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 26] [center=false] [pos=0 12 90] [ori=1 0 0 0 -1 0 0 0 -1]
 
 0 //StudLab connections from=estimated
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=60 40 -12] [ori=0 1 0 0 0 1 1 0 0]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [group=tyre18.5] [gender=M] [bounding=cyl 19.5 13] [center=false] [pos=55 40 0] [ori=0 -1 0 -1 0 0 0 0 -1]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-60 52 0] [ori=0 -1 0 -1 0 0 0 0 -1]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [group=tyre18.5] [gender=M] [bounding=cyl 19.5 13] [center=false] [pos=-55 40 0] [ori=0 1 0 0 0 1 1 0 0]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [group=tyre18.5] [gender=F] [bounding=cyl 19.5 6] [center=false] [pos=-54 40 0] [ori=0 1 0 0 0 1 1 0 0]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [group=tyre18.5] [gender=F] [bounding=cyl 19.5 6] [center=false] [pos=54 40 0] [ori=0 -1 0 0 0 1 -1 0 0]
@@ -67,9 +65,3 @@
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [group=tyre18.5] [gender=F] [bounding=cyl 19.5 6] [center=false] [pos=-54 40 -60] [ori=0 1 0 0 0 1 1 0 0]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [group=tyre18.5] [gender=F] [bounding=cyl 19.5 6] [center=false] [pos=54 40 -60] [ori=0 -1 0 0 0 1 -1 0 0]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [group=tyre18.5] [gender=F] [bounding=cyl 19.5 6] [center=false] [pos=54 40 60] [ori=0 -1 0 0 0 1 -1 0 0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=60 40 -72] [ori=0 1 0 -1 0 0 0 0 1]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=60 40 48] [ori=0 1 0 -1 0 0 0 0 1]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=60 40 -12] [ori=0 1 0 -1 0 0 0 0 1]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-60 52 60] [ori=0 -1 0 1 0 0 0 0 1]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-60 52 -60] [ori=0 -1 0 1 0 0 0 0 1]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-60 52 0] [ori=0 -1 0 1 0 0 0 0 1]

@@ -42,10 +42,6 @@
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=50 24 0] [ori=1 0 0 0 1 0 0 0 1]
 0 //StudLab seat [70.0,24.0,0.0,0.0,1.0,0.0,4.0]
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=70 24 0] [ori=1 0 0 0 1 0 0 0 1]
-0 //StudLab seat [-60.0,24.0,0.0,0.0,1.0,0.0,14.0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=lightStud] [gender=F] [caps=one] [secs=R 6 14] [center=false] [pos=-60 24 0] [ori=1 0 0 0 1 0 0 0 1]
-0 //StudLab seat [60.0,24.0,0.0,0.0,1.0,0.0,14.0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=lightStud] [gender=F] [caps=one] [secs=R 6 14] [center=false] [pos=60 24 0] [ori=1 0 0 0 1 0 0 0 1]
 
 0 //StudLab connections from=primitives
 0 !LDCAD SNAP_CYL [id=stud3] [scale=YOnly] [mirror=cor] [gender=M] [caps=one] [secs=R 4 4] [center=false] [pos=20 20 0] [ori=-1 0 0 0 -1 0 0 0 1]
@@ -59,3 +55,10 @@
 0 !LDCAD SNAP_CYL [id=studo] [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-30 -4 0] [ori=1 0 0 0 -1 0 0 0 -1]
 0 !LDCAD SNAP_CYL [id=studo] [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-50 -4 0] [ori=1 0 0 0 -1 0 0 0 -1]
 0 !LDCAD SNAP_CYL [id=studo] [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-70 -4 0] [ori=1 0 0 0 -1 0 0 0 -1]
+
+0 //StudLab connections from=library
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=lightStud] [gender=F] [caps=one] [secs=R 6 14] [center=false] [pos=-60 24 0] [ori=1 0 0 0 1 0 0 0 1]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=lightStud] [gender=F] [caps=one] [secs=R 6 14] [center=false] [pos=60 24 0] [ori=1 0 0 0 1 0 0 0 1]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=lightStud] [gender=M] [caps=one] [secs=R 6 9] [center=false] [pos=-40 10 -9] [ori=1 0 0 0 0 -1 0 1 0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=lightStud] [gender=M] [caps=one] [secs=R 6 9] [center=false] [pos=0 10 -9] [ori=1 0 0 0 0 -1 0 1 0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=lightStud] [gender=M] [caps=one] [secs=R 6 9] [center=false] [pos=40 10 -9] [ori=1 0 0 0 0 -1 0 1 0]

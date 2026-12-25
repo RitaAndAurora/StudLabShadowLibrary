@@ -8,12 +8,12 @@ The StudLab Shadow Library complements the already existing LDCad Shadow Library
 
 The files use standard LDCad snap commands. The library is created by combining information already present in the LDCad Shadow Library with other information provided by StudLab's automatic estimator and manual corrections, which requires a rather complex merging process. For that reason, we mostly provide part-specific `.dat` files. Direct use of this library in LDCad should be possible, but it is untested.
 
-The library contains 25983 files, including 24981 resolved part files and 1002 reusable entries. The `parts/` folder holds part and subpart files, and `p/` holds primitive files. Comments identify the source of the connections and can be ignored by compatible readers.
+The library contains 26233 files, including 25231 resolved part files and 1002 reusable entries. The `parts/` folder holds part and subpart files, and `p/` holds primitive files. Comments identify the source of the connections and can be ignored by compatible readers.
 
 ## Source versions
 
 - LDCad Shadow Library commit · [`9b1131fb1991f8c0bfc072325e4e12f6271aba35`](https://github.com/RolandMelkert/LDCadShadowLibrary/commit/9b1131fb1991f8c0bfc072325e4e12f6271aba35)
-- LDraw Parts Library release · 2026-10
+- LDraw Parts Library release · 2026-11
 
 ## Licence
 

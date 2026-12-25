@@ -4,7 +4,7 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 //Made by StudLab from the LDraw library, the LDCad shadow library and StudLab's.
-0 //StudLab tier=subpart described=0 estimated=4 studs=shadow antistuds=none
+0 //StudLab tier=subpart described=0 estimated=6 studs=shadow antistuds=none
 0 !LDCAD SNAP_CLEAR
 
 0 //StudLab studs from=primitives
@@ -24,6 +24,7 @@
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=two] [secs=R 4 22.5] [center=false] [slide=true] [pos=0 0 -46] [ori=1 0 0 0 0.1842 -0.9829 0 0.9829 0.1842]
 
 0 //StudLab connections from=estimated
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=none] [secs=R 4 10] [center=true] [slide=true] [pos=0 -14.55 -70.41] [ori=1 0 0 0 0.944 0.33 0 -0.33 0.944]
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=none] [secs=R 4 26] [center=true] [slide=true] [pos=0 -21.641 -67.97] [ori=0 1 0 -1 0 0 0 0 1]
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=none] [secs=R 4 36.5] [center=true] [slide=true] [pos=0 18.613 -60.581] [ori=1 0 0 0 0.8263 -0.5632 0 0.5632 0.8263]
 

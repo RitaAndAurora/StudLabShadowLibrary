@@ -35,7 +35,7 @@
 0 !LDCAD SNAP_CYL [id=axlehole] [scale=YOnly] [mirror=cor] [gender=F] [caps=none] [secs=A 6 20] [center=false] [slide=true] [pos=21.261 1.827 20] [ori=-0.3827 -0.9239 0 -0.9239 0.3827 0 0 0 -1]
 
 0 //StudLab connections from=estimated
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=true] [slide=true] [pos=-90 0 0] [ori=0 1 0 -1 0 0 0 0 1]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=true] [slide=true] [pos=90 0 0] [ori=0 1 0 -1 0 0 0 0 1]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=false] [slide=true] [pos=-100 0 0] [ori=0 -1 0 1 0 0 0 0 1]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=false] [slide=true] [pos=100 0 0] [ori=0 1 0 -1 0 0 0 0 1]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [gender=M] [bounding=sph 8] [placement=free] [center=false] [pos=-16 -6 22] [ori=1 0 0 0 1 0 0 0 1]
 0 !LDCAD SNAP_GEN [scale=none] [mirror=none] [gender=M] [bounding=sph 8] [placement=free] [center=false] [pos=-16 -6 -22] [ori=1 0 0 0 1 0 0 0 1]

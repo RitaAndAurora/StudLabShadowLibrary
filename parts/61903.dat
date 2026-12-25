@@ -12,3 +12,5 @@
 0 !LDCAD SNAP_CLP [scale=none] [mirror=none] [group=uniJnt] [radius=6] [length=20] [center=true] [pos=0 0 0] [ori=0 -1 0 1 0 0 0 0 1]
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=A 6 20] [center=false] [slide=true] [pos=0 0 -30] [ori=0 0 1 -1 0 0 0 -1 0]
 0 !LDCAD SNAP_CLP [scale=none] [mirror=none] [group=uniJnt] [radius=6] [length=20] [center=true] [pos=0 0 0] [ori=-1 0 0 0 1 0 0 0 -1]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=uniJnt] [gender=M] [caps=two] [secs=R 6 20] [center=true] [pos=0 0 0] [ori=0 -1 0 1 0 0 0 0 1]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [group=uniJnt] [gender=M] [caps=two] [secs=R 6 20] [center=true] [pos=0 0 0] [ori=-1 0 0 0 -1 0 0 0 1]
