@@ -35,6 +35,24 @@
 0 //StudLab seat [40.0,42.0,0.0,-1.0,0.0,0.0,4.0]
 0 !LDCAD SNAP_CYL [id=astud] [scale=YOnly] [mirror=cor] [gender=F] [caps=A] [secs=R 6 4] [center=false] [pos=44 42 0] [ori=0 1 0 0 0 -1 -1 0 0]
 
+0 //StudLab antistuds from=estimated
+0 //StudLab seat [30.0,160.0,20.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=30 160 20] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [30.3,160.0,-18.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=30.3 160 -18] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [-30.0,160.0,20.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=-30 160 20] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [-30.3,160.0,-18.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=-30.3 160 -18] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [30.0,160.0,-20.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=30 160 -20] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [-30.0,160.0,-20.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=-30 160 -20] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [-30.0,160.0,0.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=-30 160 0] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [30.0,160.0,0.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=30 160 0] [ori=1 0 0 0 1 0 0 0 1]
+
 0 //StudLab connections from=primitives
 0 !LDCAD SNAP_CYL [id=studo] [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=44 42 0] [ori=0 1 0 1 0 0 0 0 -1]
 0 !LDCAD SNAP_CYL [id=studo] [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 4 4] [center=false] [pos=-44 42 0] [ori=0 -1 0 1 0 0 0 0 1]

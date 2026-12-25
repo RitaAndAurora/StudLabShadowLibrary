@@ -11,6 +11,10 @@
 0 //StudLab seat [0.0,0.0,43.0,0.0,0.0,-1.0]
 0 //StudLab seat [0.0,-3.0,0.0,0.0,1.0,0.0]
 
+0 //StudLab antistuds from=estimated
+0 //StudLab seat [0.0,0.0,38.0,0.0,0.0,1.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=none] [secs=R 6 16] [center=true] [slide=true] [pos=0 0 30] [ori=0 0 1 1 0 0 0 1 0]
+
 0 //StudLab connections from=primitives
 0 !LDCAD SNAP_CYL [id=connhol3] [scale=none] [mirror=cor] [gender=F] [caps=none] [secs=R 6 16  R 8 2] [center=true] [slide=true] [pos=0 0 51] [ori=-1 0 0 -0 0 -1 -0 -1 0]
 0 !LDCAD SNAP_CYL [id=connhol3] [scale=none] [mirror=cor] [gender=F] [caps=none] [secs=R 6 16  R 8 2] [center=true] [slide=true] [pos=0 -11 0] [ori=1 0 0 0 1 0 0 0 1]

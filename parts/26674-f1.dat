@@ -4,7 +4,8 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 //Made by StudLab from the LDraw library, the LDCad shadow library and StudLab's.
-0 //StudLab tier=subpart described=0 estimated=2 studs=none antistuds=none
+0 //StudLab tier=subpart described=0 estimated=4 studs=studlab antistuds=none
+0 //Edited by hand: by-hand/edits/parts/26674-f1.dat
 0 !LDCAD SNAP_CLEAR
 
 0 //StudLab connections from=library

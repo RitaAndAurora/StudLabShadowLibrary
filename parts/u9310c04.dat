@@ -4,7 +4,7 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 //Made by StudLab from the LDraw library, the LDCad shadow library and StudLab's.
-0 //StudLab tier=subpart described=0 estimated=7 studs=shadow antistuds=studlab
+0 //StudLab tier=subpart described=0 estimated=17 studs=shadow antistuds=studlab
 0 !LDCAD SNAP_CLEAR
 
 0 //StudLab studs from=primitives
@@ -414,8 +414,6 @@
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=one] [secs=R 6 9] [center=false] [pos=104 137 -40] [ori=0 -1 0 0 0 -1 1 0 0]
 
 0 //StudLab antistuds from=estimated
-0 //StudLab seat [-60.0,9.0,-190.0,0.0,1.0,0.0,4.0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=-60 9 -190] [ori=1 0 0 0 1 0 0 0 1]
 0 //StudLab seat [-50.0,7.5,190.0,0.0,1.0,0.0,4.0]
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=-50 7.5 190] [ori=1 0 0 0 1 0 0 0 1]
 0 //StudLab seat [10.0,7.5,190.0,0.0,1.0,0.0,4.0]
@@ -426,8 +424,30 @@
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=40 7.5 190] [ori=1 0 0 0 1 0 0 0 1]
 0 //StudLab seat [0.0,8.5,-190.0,0.0,1.0,0.0,4.0]
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=0 8.5 -190] [ori=1 0 0 0 1 0 0 0 1]
-0 //StudLab seat [20.0,7.0,-190.0,0.0,1.0,0.0,4.0]
-0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=20 7 -190] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,30.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 30] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,50.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 50] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,70.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 70] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,90.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 90] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,110.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 110] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,130.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 130] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,-90.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 -90] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,-70.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 -70] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,-50.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 -50] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,-30.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 -30] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,-130.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 -130] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,12.0,-110.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 12 -110] [ori=1 0 0 0 1 0 0 0 1]
 
 0 //StudLab connections from=library
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=M] [caps=two] [secs=R 2 10] [center=true] [pos=106 177 54] [ori=0 0 -1 0 1 0 1 0 0]

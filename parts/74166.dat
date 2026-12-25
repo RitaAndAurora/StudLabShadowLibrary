@@ -4,7 +4,7 @@
 0 !LICENSE CC BY-SA 4.0, see LICENSE.md
 
 0 //Made by StudLab from the LDraw library, the LDCad shadow library and StudLab's.
-0 //StudLab tier=primitive described=0 estimated=167 studs=shadow antistuds=studlab
+0 //StudLab tier=primitive described=0 estimated=224 studs=shadow antistuds=studlab
 0 !LDCAD SNAP_CLEAR
 
 0 //StudLab studs from=primitives
@@ -528,3 +528,15 @@
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=150 16 50] [ori=1 0 0 0 1 0 0 0 1]
 0 //StudLab seat [150.0,16.0,70.0,0.0,1.0,0.0,4.0]
 0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=S 6 4] [center=false] [pos=150 16 70] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [-130.0,16.0,-50.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=-130 16 -50] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [130.0,16.0,-50.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=130 16 -50] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [-150.0,16.0,-10.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=-150 16 -10] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [150.0,16.0,-10.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=150 16 -10] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [-90.0,16.0,-70.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=-90 16 -70] [ori=1 0 0 0 1 0 0 0 1]
+0 //StudLab seat [90.0,16.0,-70.0,0.0,1.0,0.0,4.0]
+0 !LDCAD SNAP_CYL [scale=none] [mirror=cor] [gender=F] [caps=one] [secs=R 6 4] [center=false] [pos=90 16 -70] [ori=1 0 0 0 1 0 0 0 1]
